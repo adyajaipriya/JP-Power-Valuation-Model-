@@ -4,9 +4,9 @@ A bottom-up financial model and valuation analysis of Jaiprakash Power Ventures 
 
 ## 📈 Key Valuation Outputs
 
-- **Intrinsic Value (DCF Base Case):** ₹5.75 per share
+- **Intrinsic Value (DCF Base Case):** ₹5.25 per share
 - **Current Market Price (CMP):** ₹13.40 per share
-- **Market Status:** Overvalued by **2.33x** relative to core intrinsic cash-flow value
+- **Market Status:** Overvalued by **1.55x** relative to core intrinsic cash-flow value
 - **Weighted Average Cost of Capital (WACC):** 12.85%
 - **Terminal Growth Rate:** 4.50%
 - **Organic Expected Growth Rate:** 1.72%
