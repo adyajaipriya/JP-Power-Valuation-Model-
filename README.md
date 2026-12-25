@@ -50,7 +50,7 @@ Jaiprakash Power Ventures Ltd. presents a classic post-restructuring turnaround 
 ## Limitations
 - The DCF forecast uses an EBIT growth and reinvestment approach, not fully projected three statements.
 - The peer set is small and mixes thermal, hydro, renewable and transmission businesses.
-- Value is sensitive to WACC and terminal growth (see the sensitivity table).
+- Value is sensitive to WACC and terminal growth (see the sensitivity table on DCF Sheet).
 
 ---
 
